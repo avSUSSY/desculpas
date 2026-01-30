@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  background-image: url(img/fundo.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@font-face {
+    font-family: 'pixel';
+    src: url(fontes/Daydream\ DEMO.otf);
+}
+
+@font-face {
+    font-family: 'pixel2';
+    src: url(fontes/rainyhearts.ttf);
+}
+
+.botao {
+  width: 220px;
+  cursor: pointer;
+  border-radius: 12px;
+  border: 2px solid #ccc;
+}
+
+#tempo {
+
+  font-family: 'pixel2';
+  font-size: 25px;
+}
+
+.caixa {
+  background-color: #f5f5f5;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  width: 520px;
+  align-items: center;
+  text-align: center;
+}
+
+.caixa2 {
+  background-color: #f5f5f5;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 20px;
+  width: 520px;
+  align-items: center;
+  text-align: left;
+  font-size: 12px;
+}
+
+.caixa3 {
+  background-color: #ffffff;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 8px 12px;
+
+  width: 120px;        /* pode ajustar */
+  text-align: center;
+  font-size: 12px;
+
+  margin: 10px auto;   /* centraliza */
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.area-continuar {
+  width: 560px;          /* mesma largura da caixa */
+  display: flex;
+  justify-content: flex-end; /* joga pra direita */
+  margin-top: 10px;
+}
+
+#continuar {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.area-voltar {
+  width: 520px;              /* mesma largura da caixa */
+  display: flex;
+  justify-content: flex-start; /* esquerda */
+  margin-top: 10px;
+}
+
+#voltar {
+  position: fixed;
+  left: 450px;
+  margin-top: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.container-video {
+  flex: 1; /* ocupa o espaço */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+video {
+  width: 80%;
+  max-width: 800px;
+  border-radius: 12px;
+}
+
+
+.pagina {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1{
+    font-family: 'pixel';
+    font-size: 20px;
+}
+
+h2{
+    font-family: 'pixel2';
+    font-size: 20px;
+}

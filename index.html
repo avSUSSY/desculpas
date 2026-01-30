@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desabafos</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div id="pagina1" class="pagina">
+        <div class="comeco">
+            <div class="caixa2">
+                <h1>Oi Kaua</h1>
+                <p><h2>Eu fiz esse site no lugar de desculpa para você entender que tudo que eu fiz por você, não é corvadia, maldade ou algo do tipo, só quero que você me entenda.</h2></p>
+                <p><h2>E outra, nao se assuste e nem nd com o audio abaixo, pq realmente estava bem, e comecei a chorar muito, e n conseguia falar direito, e né... é isso</h2></p>
+            </div>
+        </div>
+
+
+        <!-- contador -->
+        <div class="caixa">
+
+            <div class="container">
+                <div class="caixa3">
+                    <p id="tempo">0:00 / 0:00</p>
+                </div>
+            </div>
+            <hr>
+
+            <img class="botao" src="img/img1.png" data-audio="videos/video1.mp4">
+            <img class="botao" src="img/img2.png" data-audio="videos/video2.mp4">
+        
+            <!-- áudio invisível -->
+            <audio id="audio"></audio>
+
+        </div>
+
+
+        <div class="area-continuar">
+            <button id="continuar">
+                <img src="img/ceta.png" width="30">
+            </button>
+        </div>
+    </div>
+
+
+
+
+    <div id="pagina2" class="pagina" style="display:none;">
+
+        <div class="caixa">
+            <h2>Video para alegrar o humor :3</h2>
+
+            <video id="video" controls width="100%">
+            <source src="img/silly-cat-video.mp4" type="video/mp4" >
+            </video>
+
+            <div class="nav-botoes">
+                <button id="voltar">
+                <img src="img/ceta2.png" width="30">
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
